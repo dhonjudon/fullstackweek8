@@ -1,0 +1,19 @@
+{
+    "name": "tusha/wsp8",
+    "autoload": {
+        "psr-4": {
+            "Tusha\\Wsp8\\Controllers\\": "app/controllers/",
+            "Tusha\\Wsp8\\Models\\": "app/models/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Tushar Dhonju",
+            "email": "dhonjutushar10@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "jenssegers/blade": "^1.4"
+    }
+}
